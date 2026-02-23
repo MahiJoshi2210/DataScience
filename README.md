@@ -1,0 +1,8 @@
+# DataScience
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+*.pkl
+*.h5
